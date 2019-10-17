@@ -1,10 +1,10 @@
-29 Eylül 2019   - Project Proposal Form
-2 Ekim 2019     - Team Setup
-9 Ekim 2019     - Project Selection Form
-18 Ekim 2019    - Project Work Plan (will be prepared as GitHub wiki page)
-1 Kasım 2019    - Literature Review Document (will be prepared as GitHub wiki page)
-22 Kasım 2019   - Software Requirements Specification (will be prepared as GitHub wiki page)
-29 Kasım 2019   - Project Webpage
-13 Aralık 2019  - Software Design Description (will be prepared as GitHub wiki page)
-27 Aralık 2019  - Project Report / Project Tracking Form (will be prepared as PDF document, added to GitHub repo, and additionally printed copy will be submitted to the coordinator)
-14/15 Ocak 2020 - Presentation (will be added to GitHub repo)
+* 29 Eylül 2019   - Project Proposal Form
+* 2 Ekim 2019     - Team Setup
+* 9 Ekim 2019     - Project Selection Form
+* 18 Ekim 2019    - Project Work Plan (will be prepared as GitHub wiki page)
+* 1 Kasım 2019    - Literature Review Document (will be prepared as GitHub wiki page)
+* 22 Kasım 2019   - Software Requirements Specification (will be prepared as GitHub wiki page)
+* 29 Kasım 2019   - Project Webpage
+* 13 Aralık 2019  - Software Design Description (will be prepared as GitHub wiki page)
+* 27 Aralık 2019  - Project Report / Project Tracking Form (will be prepared as PDF document, added to GitHub repo, and additionally printed copy will be submitted to the coordinator)
+* 14/15 Ocak 2020 - Presentation (will be added to GitHub repo)

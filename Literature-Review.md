@@ -50,3 +50,25 @@ So instead of finding similarity among users, we focus on product similarity. Wi
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/4.PNG)
 
+### Popularity Based Recommendation Systems
+
+Works based on popularity. Current products that are instant trending are used. For example, if 90% of newly registered members have purchased A, this product may be offered to the other newly registered user.
+
+### Hybrid Recommendation Systems
+
+As a result of recent researches, it has been found that combining Collaborative Filtering Systems and Content-Based Filtering Systems will be more effective. It is not very common yet.
+
+# 3.Who Uses Recommendation Systems?
+
+### Netflix
+
+Netflix, according to the Statista report, reached approximately 150 million available in the first quarter of 2019. What Netflix does is it makes predictions based on users' viewing histories and the scores they have given to movies.
+Taking advantage of big data and artificial intelligence, Netflix; analyzing the monitoring activities of millions of users every day; yet you can really guess what you want to watch, even when you don't even know what you want to watch.Its most important innovation in recent years is; while offering a film to users with different picture covers.If User1 likes romantic movies , they recommend an action film with the romantic picture cover.The cover pictures of the films are made by AI Models , not physically from the employees.
+
+### Amazon
+
+Amazon is one of the companies that do Recommandation System best and earn the best money from it. 35% of this company's revenue comes from the Recommandation Systems.Because the existing algorithms are too hard to perform in a huge data like Amazons' , They have developed their own algorithms. How Amazon's algorithm works is still unknown.This algorithm based on the Item Based Collaborative Filtering.
+
+
+
+

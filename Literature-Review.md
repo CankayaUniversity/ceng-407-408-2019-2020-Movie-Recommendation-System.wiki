@@ -36,12 +36,17 @@ This method is based on analyzing the user's activities, behaviors or preference
 
 If the want to understand better, let me think you an example. User1 chose A,B,C and User2 choose B,C,D. It is obvious that User1 will prefer D and User2 will prefer A in the future. This is exactly what the system does.
 
-There are 2 types of Collaborative Filtering Systems
-- User-User Collaborative Filtering
+_There are 2 types of Collaborative Filtering Systems_ :
+
+- User Based Collaborative Filtering
 
 This algorithm is based on associating similar customers. It works quite well but takes a long time to work. It is difficult to implement this algorithm for large platforms.
 
-- Item-Item Collaborative Filtering
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/3.PNG)
+
+- Item Based Collaborative Filtering
 
 So instead of finding similarity among users, we focus on product similarity. With this algorithm, we can easily recommend similar items to the customer who purchases any item. It worsk faster than User-User Collaborative Filtering and easy to implement to the platforms.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/4.PNG)
 

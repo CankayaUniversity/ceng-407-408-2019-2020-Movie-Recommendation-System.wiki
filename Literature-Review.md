@@ -69,6 +69,9 @@ Taking advantage of big data and artificial intelligence, Netflix; analyzing the
 
 Amazon is one of the companies that do Recommandation System best and earn the best money from it. 35% of this company's revenue comes from the Recommandation Systems.Because the existing algorithms are too hard to perform in a huge data like Amazons' , They have developed their own algorithms. How Amazon's algorithm works is still unknown.This algorithm based on the Item Based Collaborative Filtering.
 
+### Spotify
+
+Spotify is also at the top of the music industry.It gives each audience a personalized listening experience.It has more than 100 million users. Each week , Spotify presents a list of songs that users are likely to like, called _Weekly Discover_. It uses Collaborative Filtering in order to recommend a song to the people. Also they use Natural Language Processing for analyzing the lyrics of the songs in order to good suggestion.
 
 
 

@@ -1,6 +1,6 @@
 ## Abstract
 
-The aim of this project is to develop a system that can offer movie advice to people looking for movies they like or looking for similar ones they love.
+The aim of this project is to develop a system that can offer movie advice to people looking for movies they like or looking for similar ones they love.In this document , we will present you what is our project will bee look like , what are the algorithms that we may use and who use these algorithms.
 
 ## 1.Introduction
 

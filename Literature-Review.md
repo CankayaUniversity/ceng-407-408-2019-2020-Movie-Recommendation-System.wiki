@@ -76,6 +76,7 @@ Spotify is also at the top of the music industry.It gives each audience a person
 ### References
 - https://towardsdatascience.com/introduction-to-recommender-systems-6c66cf15ada
 - https://link.springer.com/article/10.1007/s11257-019-09231-w
+- http://rejoiner.com/resources/amazon-recommendations-secret-selling-online/
 
 
 

@@ -73,5 +73,9 @@ Amazon is one of the companies that do Recommandation System best and earn the b
 
 Spotify is also at the top of the music industry.It gives each audience a personalized listening experience.It has more than 100 million users. Each week , Spotify presents a list of songs that users are likely to like, called _Weekly Discover_. It uses Collaborative Filtering in order to recommend a song to the people. Also they use Natural Language Processing for analyzing the lyrics of the songs in order to good suggestion.
 
+### References
+- https://towardsdatascience.com/introduction-to-recommender-systems-6c66cf15ada
+- https://link.springer.com/article/10.1007/s11257-019-09231-w
+
 
 

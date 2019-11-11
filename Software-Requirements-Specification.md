@@ -13,3 +13,9 @@ The aim of this project is to propose movies using specific algorithms according
 User will have 2 choices:
 - Find movies similar to the movie he writes to the system
 - If the movies recommended to a friend are the same as those proposed to you, your friend's movie taste may be similar to you. System can show you the movies your friend watched.
+
+# 2.Overall Description
+
+## 2.1 Product Perspective
+
+Movie Recommendation System is a website that recommend movies to people. Users registered can see the similar movies they watched and also see which people's tastes are similar to them. They can easily find the movies they want and watch from other platforms.

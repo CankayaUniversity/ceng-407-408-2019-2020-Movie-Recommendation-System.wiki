@@ -1,11 +1,9 @@
 # 1.Introduction
 
 ## 1.1 Purpose
-
-This document describes the Movie Recommendation System. Purpose of the Movie Recommendation System is to propose new movies according to the movies people watch and enjoy.
+This document describes the Movie Recommendation System which is a web app that uses various prediction algorithms to propose their users' new movies according to their movie tastes. In addition to that, the system also proposes new movies to its users based on their friends' movie preferences. Also, the app will be compatible on mobile devices too. In this document, our main goal is to explain our project's requirements and their functionalities. The purpose of this project is to help people to find new movies to watch and share their movie interests with other people and with their friends.
 
 ## 1.2 Scope Of The Project
-
 People used to have a hard time finding a movie that suits them.Because until 10 years ago, how could we set up a fast algorithm when our computers were not running fast? Even though people found such algorithms, we couldn't implement them because our calculations powers were slow. With the development of technology, such algorithms which could work fast began to be developed. Even though we don't realize this, they offer something  every day. 
 
 The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon,Netflix and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have a large datasets of movies, but they offer to movie by looking at the movie user write to the system and give the movie name that similar to user wrote.This is user based system. In our project , we aim that use both User Based and Item Based.

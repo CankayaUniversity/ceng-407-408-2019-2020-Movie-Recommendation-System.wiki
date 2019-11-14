@@ -17,3 +17,7 @@ User will have 2 choices:
 ## 2.1 Product Perspective
 
 Movie Recommendation System is a website that recommend movies to people. Users registered can see the similar movies they watched and also see which people's tastes are similar to them. They can easily find the movies they want and watch from other platforms.
+
+## 2.2 Memory Constraints
+
+Movie Recommendation System can be reached from any computer that connect to the internet.

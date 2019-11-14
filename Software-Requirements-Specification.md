@@ -21,3 +21,7 @@ Movie Recommendation System is a website that recommend movies to people. Users 
 ## 2.2 Memory Constraints
 
 Movie Recommendation System can be reached from any computer that connect to the internet.
+
+2.3 Operations
+
+Users can use the system even if they are not registered. If the user is not registered to the system , If the user is not logged in, he can only add a movie that he watches and likes to the system and can see the movie that the system offers to the user. If the user registered to the system , he can add a friend and see the similarities of their friends film tastes. If they are similar , system give an option for looking their suggested friends movies.

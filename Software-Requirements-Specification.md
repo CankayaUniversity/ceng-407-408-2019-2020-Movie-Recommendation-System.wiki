@@ -1,32 +1,43 @@
 # 1.Introduction
 
 ## 1.1 Purpose
-This document describes the Movie Recommendation System which is a web app that uses various prediction algorithms to propose their users' new movies according to their movie tastes. In addition to that, the system also proposes new movies to its users based on their friends' movie preferences. Also, the app will be compatible on mobile devices too. In this document, our main goal is to explain our project's requirements and their functionalities. The purpose of this project is to help people to find new movies to watch and share their movie interests with other people and with their friends.
+This document describes the Movie Recommendation System which is a web app that uses various prediction algorithms to propose their users' new movies according to their movie tastes. In addition to that, the system also proposes new movies to its users based on their friends' movie preferences. Also, the app will be compatible on mobile devices too. In this document, our main goal is to explain our project's requirements and functionalities. The purpose of this project is to help people to find new movies to watch and share their movie interests with other people and with their friends.
 
 ## 1.2 Scope Of The Project
-People used to have a hard time finding a movie that suits them.Because until 10 years ago, how could we set up a fast algorithm when our computers were not running fast? Even though people found such algorithms, we couldn't implement them because our calculations powers were slow. With the development of technology, such algorithms which could work fast began to be developed. Even though we don't realize this, they offer something  every day. 
+People used to have a hard time finding a movie that suits them. Because until 10 years ago, how could we set up a fast algorithm when our computers were not running fast? Even though people found such algorithms, we couldn't implement them because our calculations powers were slow. With the development of technology, such algorithms that could work fast began to be developed. Even though we don't realize this, they offer something every day. 
 
-The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon,Netflix and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have a large datasets of movies, but they offer to movie by looking at the movie user write to the system and give the movie name that similar to user wrote.This is user based system. In our project , we aim that use both User Based and Item Based.
+The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon, Netflix, and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have large datasets of movies, but they offer to a movie by looking at the movie user write to the system and give the movie name that similar to user wrote. This is a user-based system. In our project, we aim that use both User Based and Item Based.
 
 User will have 2 choices:
 - Find movies similar to the movie he writes to the system
-- If the movies recommended to a friend are the same as those proposed to you, your friend's movie taste may be similar to you. System can show you the movies your friend watched.
+- If the movies recommended to a friend are the same as those proposed to you, your friend's movie taste may be similar to you. The system can show you the movies your friend watched.
+
+## 1.3 Glossary
+| Term  | Definitions |
+| ------------- | ------------- |
+| User  | The person who uses and interacts with the system. |
+| Guest User  | The person who can interact with the system, but can not use all of its functionalities. |
+| Registered User  | The person who can interact with the system and also can use all of its functionalities. |
+| Django  | A Python-based open-source web framework developed by Django Software Foundation. |
+| MTV | Model-Template-View architectural pattern that the Django framework uses. |
+
+
 
 # 2.Overall Description
 
 ## 2.1 Product Perspective
 
-Movie Recommendation System is a website that recommend movies to people. Users registered can see the similar movies they watched and also see which people's tastes are similar to them. They can easily find the movies they want and watch from other platforms.
+Movie Recommendation System is a website that recommends movies to people. Users registered can see the similar movies they watched and also see which people's tastes are similar to them. They can easily find the movies they want and watch from other platforms.
 
 ## 2.2 Memory Constraints
 
-Movie Recommendation System can be reached from any computer that connect to the internet.
+Movie Recommendation System can be reached from any computer that connects to the internet.
 
 ## 2.3 Operations
 
-Users can use the system even if they are not registered. If the user is not registered to the system , he can only add a movie that he watches and likes to the system and can see the movie that the system offers to the user. If the user registered to the system , he can add a friend and see the similarities of their friends film tastes. If they are similar , system give an option for looking their suggested friends movies.
+Users can use the system even if they are not registered. If the user is not registered to the system, he can only add a movie that he watches and likes to the system and can see the movie that the system offers to the user. If the user registered to the system, he can add a friend and see the similarities of their friend's film tastes. If they are similar, the system gives an option for looking at their suggested friends' movies.
 
 ## 2.4 Site Adaptation Requirements
 
-People can use our system even if they are not registered. If they are registered , they can have use more features of the system
+People can use our system even if they are not registered. If they are registered, they can have used more features of the system
 

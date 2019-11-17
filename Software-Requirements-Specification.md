@@ -41,3 +41,12 @@ Users can use the system even if they are not registered. If the user is not reg
 
 People can use our system even if they are not registered. If they are registered, they can have used more features of the system
 
+## 2.5 Product Functions
+
+Movie Recommendation System is gonna have different parts.
+
+### Home Page
+
+- Users can use the system even if they dont registered or logined to the system. 
+- If they write the name of the movie they watch and enjoy , the system will give them similar movies with the percentage of the similarity. 
+- With register button , they can register to the system.

@@ -65,6 +65,9 @@ Movie Recommendation System is gonna have different parts.
 
 Our system's language is English so , users should understand English if they want to use the system
 
+## 2.7 Use Case Diagram
+
+
 # 3.Specification of Requirements
 
 ## 3.1 External Interface Requirements

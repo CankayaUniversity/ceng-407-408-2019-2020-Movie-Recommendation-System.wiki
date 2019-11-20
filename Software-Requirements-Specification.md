@@ -61,23 +61,23 @@ Movie Recommendation System is gonna have different parts.
 
 ### Home Page
 
-- Users can use the system even if they dont registered or logined to the system. 
-- If they write the name of the movie they watch and enjoy , the system will give them similar movies with the percentage of the similarity. 
-- With register button , they can register to the system.
+- Users can use the system even if they don't register or log in to the system. 
+- If they write the name of the movie they watch and enjoy, the system will give them similar movies with the percentage of similarity. 
+- With the register button, they can register to the system.
 
 ### Add Friend Page
 
-- Users who registered , can use this page
+- Users who registered can use this page
 - Users can add a friend and see their similarity of movie tastes.
 - Users can also see their friend's movie that they watched and liked.
 
 ### Profile Page
 
-- Users can update their informations
+- Users can update their pieces of information
 
 ## 2.6 User Characteristics
 
-Our system's language is English so , users should understand English if they want to use the system
+Our system's language is English so, users should understand English if they want to use the system
 
 ## 2.7 Use Case Diagram
 [![Subsystem.jpg](https://i.postimg.cc/vmd11Tkb/Subsystem.jpg)](https://postimg.cc/SnDQ3Smv)
@@ -87,11 +87,11 @@ Our system's language is English so , users should understand English if they wa
 
 ### 3.1.1 User Interfaces
 
-Movie Recommendation System is a web based project. We will use bootstrap for better User Interface.
+Movie Recommendation System is a web-based project. We will use bootstrap for better User Interface.
 
 ### 3.1.2 Hardware Interfaces
 
-Users that want to use Recommendation System , must have :
+Users that want to use the Recommendation System must have :
 
 - At least 1 GB of Ram
 - Minimum 1 CPU
@@ -99,11 +99,11 @@ Users that want to use Recommendation System , must have :
 
 ### 3.1.3 Software Interfaces
 
-Any device that can access the internet can use our system. We recommend to use Google Chrome while using the system.
+Any device that can access the internet can use our system. We recommend using Google Chrome while using the system.
 
 ### 3.1.4 Communications Interfaces
 
-User need to have an internet connection and a web browser. 
+User needs to have an internet connection and a web browser. 
 
 ### 3.1.5 Performance Requirements
 

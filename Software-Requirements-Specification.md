@@ -1,5 +1,5 @@
 ## Table Of Contents
-* [dsdads](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification/_edit#13-glossary)
+* [dsdads](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification/#13-glossary)
 # 1.Introduction
 
 ## 1.1 Purpose

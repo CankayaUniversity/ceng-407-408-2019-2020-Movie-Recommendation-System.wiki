@@ -11,6 +11,7 @@
 * [Product Functions](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#25-product-functions)
 * [User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#26-user-characteristics)
 * [Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#27-use-case-diagram)
+### [Specification Of Requirenments](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#3specification-of-requirements)
 # 1.Introduction
 
 ## 1.1 Purpose

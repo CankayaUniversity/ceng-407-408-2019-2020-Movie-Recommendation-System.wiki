@@ -6,7 +6,7 @@
 * [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#2overall-description)
 * [Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#21-product-perspective)
 * [Memory Constraints](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#22-memory-constraints)
-* [Operations](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#13-operations)
+* [Operations](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#23-operations)
 # 1.Introduction
 
 ## 1.1 Purpose

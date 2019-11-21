@@ -108,3 +108,13 @@ User needs to have an internet connection and a web browser.
 ### 3.1.5 Performance Requirements
 
 Internet Connection Speed is not so important to use our system. Having a connection is the most important thing.
+
+## 3.2 Software System Attributes
+
+### 3.2.1 Portability
+In Movie Recommendation System, we will use Django, Vue.js, and Bootstrap. Users can access our web-based application from their devices both mobile or stationary.
+### 3.2.2 Performance
+
+### 3.2.3 Adaptability
+
+### 3.2.4 Safety Requirenments

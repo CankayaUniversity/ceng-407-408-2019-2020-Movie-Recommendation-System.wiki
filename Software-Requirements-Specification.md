@@ -12,6 +12,7 @@
 * [User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#26-user-characteristics)
 * [Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#27-use-case-diagram)
 ### [3.Specification Of Requirenments](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#3specification-of-requirements)
+### [3.1.1. External Interface Requirenments](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification#31-external-interface-requirements)
 # 1.Introduction
 
 ## 1.1 Purpose

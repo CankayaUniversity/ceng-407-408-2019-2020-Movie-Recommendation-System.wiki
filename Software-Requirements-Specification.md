@@ -113,8 +113,28 @@ Internet Connection Speed is not so important to use our system. Having a connec
 
 ### 3.2.1 Portability
 In Movie Recommendation System, we will use Django, Vue.js, and Bootstrap. Users can access our web-based application from their devices both mobile or stationary.
+
 ### 3.2.2 Performance
+
+Performance is based on the server density amd internet connection. 
 
 ### 3.2.3 Adaptability
 
+Users can use our system from the time they log in to our website. Registered users will have more features available.
+
 ### 3.2.4 Safety Requirenments
+
+There is no big deal for safety because , users will not share all their informations to the system. They just want to get a recommended movies.
+
+# 4.Planning
+
+| Task| Team Members |
+| ------------- | ------------- |
+| Machine Learning| Kaan Önder |
+| Web Front-End  | Doruk Gürsey - Önen Emre Can - Berke Saka |
+| Web Back-End  | Kaan Önder - Doruk Gürsey - Önen Emre Can  |
+| Advertisement| Berke Saka |
+
+# 5.Conclusion
+
+This software document contains more details about the project. The software we will use, the movements of the users who will use the system, which team member is responsible for which task are stated in this document. Thanks to this document, it will be easier for us to do the project, and when we forget something or want to remember, we will be able to go back and continue the project by looking at this documentation.

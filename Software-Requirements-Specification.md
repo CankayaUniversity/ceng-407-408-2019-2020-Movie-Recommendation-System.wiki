@@ -28,12 +28,12 @@
 # 1.Introduction
 
 ## 1.1 Purpose
-This document describes the Movie Recommendation System which is a web app that uses various prediction algorithms to propose their users' new movies according to their movie tastes. In addition to that, the system also proposes new movies to its users based on their friends' movie preferences. Also, the app will be compatible on mobile devices too. In this document, our main goal is to explain our project's requirements and functionalities. The purpose of this project is to help people to find new movies to watch and share their movie interests with other people and with their friends.
+<p align=justify>This document describes the Movie Recommendation System which is a web app that uses various prediction algorithms to propose their users' new movies according to their movie tastes. In addition to that, the system also proposes new movies to its users based on their friends' movie preferences. Also, the app will be compatible with mobile devices too. In this document, our main goal is to explain our project's requirements and functionalities. The purpose of this project is to help people to find new movies to watch and share their movie interests with other people and with their friends.
 
 ## 1.2 Scope Of The Project
-People used to have a hard time finding a movie that suits them. Because until 10 years ago, how could we set up a fast algorithm when our computers were not running fast? Even though people found such algorithms, we couldn't implement them because our calculations powers were slow. With the development of technology, such algorithms that could work fast began to be developed. Even though we don't realize this, they offer something every day. 
+<p align=justify>People used to have a hard time finding a movie that suits them. Because until 10 years ago, how could we set up a fast algorithm when our computers were not running fast? Even though people found such algorithms, we couldn't implement them because our calculations powers were slow. With the development of technology, such algorithms that could work fast began to be developed. Even though we don't realize this, they offer something every day. 
 
-The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon, Netflix, and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have large datasets of movies, but they offer to a movie by looking at the movie user write to the system and give the movie name that similar to user wrote. This is a user-based system. In our project, we aim that use both User Based and Item Based.
+<p align=justify>The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon, Netflix, and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have large datasets of movies, but they offer to a movie by looking at the movie user write to the system and give the movie name that similar to user wrote. This is a user-based system. In our project, we aim that use both User Based and Item Based.
 
 User will have 2 choices:
 - Find movies similar to the movie he writes to the system
@@ -54,7 +54,7 @@ User will have 2 choices:
 
 ## 2.1 Product Perspective
 
-Movie Recommendation System is a website that recommends movies to people. Users registered can see the similar movies they watched and also see which people's tastes are similar to them. They can easily find the movies they want and watch from other platforms.
+<p align=justify>Movie Recommendation System is a website that recommends movies to people. Users registered can see the similar movies they watched and also see which people's tastes are similar to them. They can easily find the movies they want and watch from other platforms.
 
 ## 2.2 Memory Constraints
 
@@ -62,11 +62,11 @@ Movie Recommendation System can be reached from any computer that connects to th
 
 ## 2.3 Operations
 
-Users can use the system even if they are not registered. If the user is not registered to the system, he can only add a movie that he watches and likes to the system and can see the movie that the system offers to the user. If the user registered to the system, he can add a friend and see the similarities of their friend's film tastes. If they are similar, the system gives an option for looking at their suggested friends' movies.
+<p align=justify>Users can use the system even if they are not registered. If the user is not registered to the system, he can only add a movie that he watches and likes to the system and can see the movie that the system offers to the user. If the user registered to the system, he can add a friend and see the similarities of their friend's film tastes. If they are similar, the system gives an option for looking at their suggested friends' movies.
 
 ## 2.4 Site Adaptation Requirements
 
-People can use our system even if they are not registered. If they are registered, they can have used more features of the system
+<p align=justify>People can use our system even if they are not registered. If they are registered, they can have used more features of the system
 
 ## 2.5 Product Functions
 
@@ -81,7 +81,7 @@ Movie Recommendation System is gonna have different parts.
 ### Add Friend Page
 
 - Users who registered can use this page
-- Users can add a friend and see their similarity of movie tastes.
+- Users can add a friend and see their similarity in movie tastes.
 - Users can also see their friend's movie that they watched and liked.
 
 ### Profile Page
@@ -125,7 +125,7 @@ Internet Connection Speed is not so important to use our system. Having a connec
 ## 3.2 Software System Attributes
 
 ### 3.2.1 Portability
-In Movie Recommendation System, we will use Django, Vue.js, and Bootstrap. Users can access our web-based application from their devices both mobile or stationary.
+<p align=justify>In Movie Recommendation System, we will use Django, Vue.js, and Bootstrap. Users can access our web-based application from their devices both mobile or stationary.
 
 ### 3.2.2 Performance
 
@@ -150,4 +150,4 @@ There is no big deal for safety because , users will not share all their informa
 
 # 5.Conclusion
 
-This software document contains more details about the project. The software we will use, the movements of the users who will use the system, which team member is responsible for which task are stated in this document. Thanks to this document, it will be easier for us to do the project, and when we forget something or want to remember, we will be able to go back and continue the project by looking at this documentation.
+<p align=justify>This software document contains more details about the project. The software we will use, the movements of the users who will use the system, which team member is responsible for which task are stated in this document. Thanks to this document, it will be easier for us to do the project, and when we forget something or want to remember, we will be able to go back and continue the project by looking at this documentation.

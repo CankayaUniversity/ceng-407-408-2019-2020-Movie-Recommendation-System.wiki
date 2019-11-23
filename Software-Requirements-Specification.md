@@ -135,7 +135,7 @@ Performance is based on the server density amd internet connection.
 
 Users can use our system from the time they log in to our website. Registered users will have more features available.
 
-### 3.2.4 Safety Requirenments
+### 3.2.4 Safety Requirements
 
 There is no big deal for safety because , users will not share all their informations to the system. They just want to get a recommended movies.
 

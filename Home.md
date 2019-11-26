@@ -6,10 +6,11 @@ Welcome to our Movie Recommendation System Project
 - Önen Emre Can
 - Berke Saka
 
+## Documents
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Project-Work-Plan)
 
-[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Project-Work-Plan)
-<br>
-[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Literature-Review)
-<br>
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Literature-Review)
 
-[Our Project Web Page](https://dorukgursey.github.io/MREWEBPAGE/)
+* [Software Requirenment Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification)
+
+* [Our Project Web Page](https://dorukgursey.github.io/MREWEBPAGE/)

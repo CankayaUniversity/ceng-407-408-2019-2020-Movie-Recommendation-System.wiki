@@ -9,5 +9,7 @@ Welcome to our Movie Recommendation System Project
 
 [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Project-Work-Plan)
 <br>
+[Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Literature-Review)
+<br>
 
 [Our Project Web Page](https://dorukgursey.github.io/MREWEBPAGE/)

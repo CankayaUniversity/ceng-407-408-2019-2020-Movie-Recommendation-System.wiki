@@ -2,11 +2,7 @@
 
 ## 1.1 Purpose
 
-The aim of this document is to test the behavior of a Movie Recommendation System and more details.
-
-At first, our target users are the ones who find the movies which is closer to their movie tastes. Our biggest goal is to help people after successfully setting up our algorithm.We think we will change the way people view movies.
-
-There will be a dataset for our system to use effectively.Users can enter their information into the system and keep them in a database.The best part is that we will keep the movies recommended to the users in a database, so that we can find out which users enjoy the same movie tastes. Users have to sign up if they want to look at users who enjoy the movies closer to them.
+The aim of this document is to test the behavior of a Movie Recommendation System and more details.At first, our target users are the ones who find the movies which is closer to their movie tastes. Our biggest goal is to help people after successfully setting up our algorithm.We think we will change the way people view movies.There will be a dataset for our system to use effectively.Users can enter their information into the system and keep them in a database.The best part is that we will keep the movies recommended to the users in a database, so that we can find out which users enjoy the same movie tastes. Users have to sign up if they want to look at users who enjoy the movies closer to them.
 
 On the other hand, our system is also free to use without registered.If you do not register, you can only see movies that are similar to your own taste, not the others.
 
@@ -14,6 +10,8 @@ On the other hand, our system is also free to use without registered.If you do n
 
 We are going to use Python and its frameworks for this project because,Python is a programming language that works very well in machine learning algorithms and has a very good interface within websites.Python is one of the easiest languages to learn and process. Clear definition of syntax; its simple interface makes it easier to read. Another advantage of Python is its ability to access standard libraries. UNIX can be moved to platforms such as Windows and Macintosh without requiring interface changes.Python's source code is easy to maintain and allows the use of interactive modes. Another reason why Python is so popular is its wide range of operations, including data mining and deep learning.
 
-We think to use PostgreSQL or SQLite for the database design.We are gonna decide while developing the project.The database has a very important place here because the application runs completely through the database.Thanks to the database we will be able to collect information about users and give them the information they want.For the background we are thinking of using html, css and javascript.
+# 2. Architecture Design
 
-We will use Django Framework.The main purpose of the Django Project is to facilitate the use of complex web applications. Django is designed with a policy of reusability, modularity and rapid development process.Django also provides a dynamic management panel that incorporates the basic record insertion, deletion, editing and update functions for each project. A convenient web framework for those who want to get rid of complex databasesDjango is an open source web framework that uses an MVT architect structure written in Python programming language. The structure we call MVT is Model, View and Template. It shows us that Django was coded in the development stage by paying attention to this structure.
+## 2.1. Project Design Approach
+
+For developing the project, we have planned to use Django Framework.The main purpose of the Django Framework is to facilitate the use of complex web applications. Django is designed with a policy of reusability, modularity and rapid development process.Django also provides a dynamic management panel that incorporates the basic record insertion, deletion, editing and update functions for each project. A convenient web framework for those who want to get rid of complex databasesDjango is an open source web framework that uses an MVT architect structure written in Python programming language. The structure we call MVT is Model, View and Template. It shows us that Django was coded in the development stage by paying attention to this structure.Also,we think to use PostgreSQL or SQLite for the database design.We will decide while developing the project.The database has a very important place here because the application runs completely through the database.Thanks to the database we will be able to collect information about users and give them the information they want.For the background we are thinking of using html, css and javascript.

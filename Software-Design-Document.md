@@ -11,8 +11,16 @@ On the other hand, our system is also free to use without registered.If you do n
 We are going to use Python and its frameworks for this project because,Python is a programming language that works very well in machine learning algorithms and has a very good interface within websites.Python is one of the easiest languages to learn and process. Clear definition of syntax; its simple interface makes it easier to read. Another advantage of Python is its ability to access standard libraries. UNIX can be moved to platforms such as Windows and Macintosh without requiring interface changes.Python's source code is easy to maintain and allows the use of interactive modes. Another reason why Python is so popular is its wide range of operations, including data mining and deep learning.
 
 ## 1.3 Glossary
-
+| Term  | Definitions |
+| ------------- | ------------- |
+| Django  | A Python-based open-source web framework developed by Django Software Foundation. |
+| MVT | Model-View-Template architectural pattern that the Django framework uses. |
+| PostgreSQL | A general-purpose object-relational database management system.|
+| SCRUM | An agile software development methodology based on iterative and incremental approach. |
 ## 1.4 Overview Of Document
+
+More detailed information of the rest of the content is clarified in below sections. Section 2.1. is "Architecture Design Approach" which contains information about the development methodology of the project. Section 2.2 contains information about which technologies that will our project have and how will we use them. Section 2.3 is the Class diagram that represents the structure of a system by showing the system's classes, their attributes, operations, and the relationships among objects. Section 2.4 contains information about different roles of the system's architectural components. Such as "Admin Operations", "User Operations" , "Prediction System ". Section 2.5 contains the activity diagram of the project that represents the workflows of activities and actions.
+
 
 # 2. Architectural Design
 

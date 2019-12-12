@@ -35,7 +35,7 @@
 
 
 ## 2.3. Class Diagram
-
+![ClassDiagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/MRE%20Class%20Diagram.jpeg?raw=true)
 ## 2.4 Architecture Design of Movie Recommendation System
 
 ## 2.5 Activity Diagram

@@ -81,7 +81,7 @@ Movie Recommendation System is gonna have different parts.
 ### Add Friend Page
 
 - Users who registered can use this page
-- Users can add a friend and see their similarity in movie tastes.
+- Users can add a friend and see their similarities in movie tastes.
 - Users can also see their friend's movie that they watched and liked.
 
 ### Profile Page
@@ -137,7 +137,7 @@ Users can use our system from the time they log in to our website. Registered us
 
 ### 3.2.4 Safety Requirements
 
-There is no big deal for safety because , users will not share all their informations to the system. They just want to get a recommended movies.
+There is no big deal for safety because users will not share all their pieces of information to the system. They just want to get recommended movies.
 
 # 4.Planning
 

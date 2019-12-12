@@ -10,6 +10,10 @@ On the other hand, our system is also free to use without registered.If you do n
 
 We are going to use Python and its frameworks for this project because,Python is a programming language that works very well in machine learning algorithms and has a very good interface within websites.Python is one of the easiest languages to learn and process. Clear definition of syntax; its simple interface makes it easier to read. Another advantage of Python is its ability to access standard libraries. UNIX can be moved to platforms such as Windows and Macintosh without requiring interface changes.Python's source code is easy to maintain and allows the use of interactive modes. Another reason why Python is so popular is its wide range of operations, including data mining and deep learning.
 
+## 1.3 Glossary
+
+## 1.4 Overview Of Document
+
 # 2. Architectural Design
 
 ## 2.1. Architecture Design Approach
@@ -18,7 +22,7 @@ For developing the project, we have planned to use scrum method.Scrum is a term 
 
 ## 2.2. Technologies Used
 
-we have planned to use Django Framework.The main purpose of the Django Framework is to facilitate the use of complex web applications. Django is designed with a policy of reusability, modularity and rapid development process.Django also provides a dynamic management panel that incorporates the basic record insertion, deletion, editing and update functions for each project. A convenient web framework for those who want to get rid of complex databases.Django is an open source web framework that uses an MVT architect structure written in Python programming language. The structure we call MVT is Model, View and Template. It shows us that Django was coded in the development stage by paying attention to this structure.Also,we think to use PostgreSQL or SQLite for the database design.We will decide while developing the project.The database has a very important place here because the application runs completely through the database.Thanks to the database we will be able to collect information about users and give them the information they want.For the background we are thinking of using html, css and javascript.
+We have planned to use Django Framework.The main purpose of the Django Framework is to facilitate the use of complex web applications. Django is designed with a policy of reusability, modularity and rapid development process.Django also provides a dynamic management panel that incorporates the basic record insertion, deletion, editing and update functions for each project. A convenient web framework for those who want to get rid of complex databases.Django is an open source web framework that uses an MVT architect structure written in Python programming language. The structure we call MVT is Model, View and Template. It shows us that Django was coded in the development stage by paying attention to this structure. Also, we think to use PostgreSQL or SQLite for the database design.We will decide while developing the project.The database has a very important place here because the application runs completely through the database.Thanks to the database we will be able to collect information about users and give them the information they want.For the background we are thinking of using html, css and javascript.
 
 
 

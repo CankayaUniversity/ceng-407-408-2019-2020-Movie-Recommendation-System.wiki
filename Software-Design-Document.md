@@ -35,7 +35,7 @@
 
 
 ## 2.3. Class Diagram
-<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/MRE%20Class%20Diagram.jpeg?raw=true" align="center" height="2000" width="2000" ></a>
+<a href="url"><img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/MRE%20Class%20Diagram.jpeg?raw=true" align="center" height="1600" width="1200" ></a>
 [Click for a better view](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/MRE%20Class%20Diagram.jpeg?raw=true)
 ## 2.4 Architecture Design of Movie Recommendation System
 

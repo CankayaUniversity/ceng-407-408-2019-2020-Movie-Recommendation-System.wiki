@@ -46,6 +46,30 @@ A convenient web framework for those who want to get rid of complex databases. D
 [Click for a better view](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/MRE%20Class%20Diagram.jpeg?raw=true)
 ## 2.4 Architecture Design of Movie Recommendation System
 
+
+### 2.4.1 Actors
+
+| Position| Registered User|
+| ------------- | ------------- |
+| Login Page| The user can login to the system |
+| User Profile Page| The user registered to the system can update his / her profile information from the Home Page |
+| Home Page| The user can list the movies that are similar to the desired movie with the details. |
+| Home Page| The user can add a friend |
+| Home Page| The user can see his / her friends list |
+| Home Page| The user can see their friend's movie that movies tastes are similar to his / her movie taste which is performed by the machine learning algorithm |
+
+
+| Position| UnRegistered User|
+| ------------- | ------------- |
+| Login Page| The user can login to the system |
+| Register Page| The user can register to the system |
+| Home Page| The user can list the movies that are similar to the desired movie with less details. |
+
+
+
+
+
+
 ## 2.5 Activity Diagram
 ![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/activiity_diagram.PNG?raw=true)
 <br>

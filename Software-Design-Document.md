@@ -46,21 +46,26 @@
 ## 3.1 UI Design Description
 Our project's UI (User Interface) Design will contain 5 different user interactable sub-parts. They are all explained below.
 <br>
-* ****Login Page:**** Registered users logs in to the system by validating their own username and password.
+* ****Login Page:**** Registered users logs in to the system by validating their own username and password.(Figure 2)
 
-* ****Register Page:**** Users register to the system by entering their information. After this process, the system saves the user to the database as a registered user.
+* ****Register Page:**** Users register to the system by entering their information. After this process, the system saves the user to the database as a registered user.(Figure 1)
 
-* ****Home Page:**** The system redirects registered or unregistered users to this page. Most of the system's functionalities can be accessed from this page.
+* ****Home Page:**** The system redirects registered or unregistered users to this page. Most of the system's functionalities can be accessed from this page.(Figure 3)
 
 * ****User Profile:**** Registered users can change their information from this page. Also, they can add or remove friends from this page.
 
 * ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.
 
-## 3.2 UI Design
+## 3.2 UI Design Ideas
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/REGISTER.PNG?raw=true" width="500">
 
-
+* Figure 1
 <br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/LOGIN.PNG?raw=true" width="500">
+
+* Figure 2
 <br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/HOMEPAGE.PNG?raw=true" width="500">
+
+* Figure 3
+<br>

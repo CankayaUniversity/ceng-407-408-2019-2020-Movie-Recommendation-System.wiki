@@ -58,3 +58,4 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 
 ## 3.2 UI Design
 ![UI1](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/REGISTER.PNG?raw=true)
+![UI2](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/LOGIN.PNG?raw=true)

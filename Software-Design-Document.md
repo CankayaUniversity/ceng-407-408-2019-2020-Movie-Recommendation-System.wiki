@@ -1,3 +1,19 @@
+## Table Of Contents
+* [1.Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#1-introduction)
+* [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#11-purpose)
+* [1.2 Scope Of The Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#12-scope-of-project)
+* [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#13-glossary)
+* [1.4 Overview Of Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#14-overview-of-document)
+* [2.Architectural Design](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#2-architectural-design)
+* [2.1 Architecture Design Approach](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#21-architecture-design-approach)
+* [2.2 Technologies Used](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#22-technologies-used)
+* [2.3 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#23-class-diagram)
+* [2.4 Architecture Design Of Movie Recommendation System](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#24-architecture-design-of-movie-recommendation-system)
+* [2.5 Actors](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#241-actors)
+* [2.6 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#25-activity-diagram)
+* [3. Use Case Realizations](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#3-use-case-realizations)
+[3.1 UI Design Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#32-ui-design-description)
+[2.3 UI Design Ideas](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#33-ui-design-ideas)
 # 1. Introduction
 
 ## 1.1 Purpose
@@ -79,7 +95,7 @@ A convenient web framework for those who want to get rid of complex databases. D
 ![use](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)
 <br>
 [Click For A Better View](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)
-## 3.2 UI Design Description
+## 3.1 UI Design Description
 Our project's UI (User Interface) Design will contain 5 different user interactable sub-parts. They are all explained below.
 <br>
 * ****Login Page:**** Registered users logs in to the system by validating their own username and password.(Figure 2)
@@ -92,7 +108,7 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 
 * ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.
 
-## 3.3 UI Design Ideas
+## 3.2 UI Design Ideas
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/REGISTER.PNG?raw=true" width="500">
 
 * Figure 1

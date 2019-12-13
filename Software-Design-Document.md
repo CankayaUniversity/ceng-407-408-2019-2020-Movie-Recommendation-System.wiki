@@ -75,7 +75,7 @@
 | Home Page| The user can see their friend's movie that movies tastes are similar to his / her movie taste which is performed by the machine learning algorithm |
 
 
-| Position| UnRegistered User|
+| Position| Unregistered User|
 | ------------- | ------------- |
 | Login Page| The user can login to the system |
 | Register Page| The user can register to the system |

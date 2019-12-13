@@ -1,5 +1,5 @@
 ## Table Of Contents
-* [1.Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#1-introduction)
+* [1.Introduction](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/#1-introduction)
 * [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#11-purpose)
 * [1.2 Scope Of The Project](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#12-scope-of-project)
 * [1.3 Glossary](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#13-glossary)
@@ -12,8 +12,8 @@
 * [2.5 Actors](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#241-actors)
 * [2.6 Class Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#25-activity-diagram)
 * [3. Use Case Realizations](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#3-use-case-realizations)
-[3.1 UI Design Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#32-ui-design-description)
-[2.3 UI Design Ideas](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#33-ui-design-ideas)
+* [3.1 UI Design Description](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#32-ui-design-description)
+* [2.3 UI Design Ideas](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document/_edit#33-ui-design-ideas)
 # 1. Introduction
 
 ## 1.1 Purpose

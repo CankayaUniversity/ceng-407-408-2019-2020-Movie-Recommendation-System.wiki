@@ -41,7 +41,7 @@
 ## 2.4 Architecture Design of Movie Recommendation System
 
 ## 2.5 Activity Diagram
-
+![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/activiity_diagram.PNG?raw=true)
 # 3. Use Case Realizations
 
 ![use](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)

@@ -47,6 +47,8 @@
 # 3. Use Case Realizations
 
 ![use](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)
+
+[Click For A Better Vİew](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)
 ## 3.2 UI Design Description
 Our project's UI (User Interface) Design will contain 5 different user interactable sub-parts. They are all explained below.
 <br>

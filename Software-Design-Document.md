@@ -43,7 +43,7 @@
 ## 2.5 Activity Diagram
 
 # 3. Use Case Realizations
-## 3.1 UI Design
+## 3.1 UI Design Description
 Our project's UI (User Interface) Design will contain 5 different user interactable sub-parts. They are all explained below.
 <br>
 * ****Login Page:**** Registered users logs in to the system by validating their own username and password.
@@ -55,3 +55,6 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 * ****User Profile:**** Registered users can change their information from this page. Also, they can add or remove friends from this page.
 
 * ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.
+
+## 3.2 UI Design Shapes
+

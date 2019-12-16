@@ -72,6 +72,7 @@
 | Home Page| The user can list the movies that are similar to the desired movie with the details. |
 | Home Page| The user can add a friend |
 | Home Page| The user can see his / her friends list |
+| Home Page| The user can select the movies they watched for the background of User-User recommendation |
 | Home Page| The user can see their friend's movie that movies tastes are similar to his / her movie taste which is performed by the machine learning algorithm |
 
 

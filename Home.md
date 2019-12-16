@@ -1,4 +1,4 @@
-# Welcome to our Movie Recommendation System Project
+## Welcome to our Movie Recommendation System Project
 
 ## **Team Members**
 - Kaan Önder

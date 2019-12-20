@@ -20,11 +20,11 @@
 
 <p align=justify>The aim of this document is to test the behavior of a Movie Recommendation System and more details. At first, our target users are the ones who find movies that are closer to their movie tastes. Our biggest goal is to help people after successfully setting up our algorithm. We think we will change the way people view movies. There will be a dataset for our system to use effectively. Users can enter their information into the system and keep them in a database. The best part is that we will keep the movies recommended to the users in a database so that we can find out which users enjoy the same movie tastes. Users have to sign up if they want to look at users who enjoy the movies closer to them.
 
-<p align=justify>On the other hand, our system is also free to use without registering.If you do not register, you can only see movies that are similar to your own taste, not the others.
+<p align=justify>On the other hand, our system is also free to use without registering. If you do not register, you can only see movies that are similar to your own taste, not the others.
 
 ## 1.2 Scope of Project
 
-<p align=justify>We are going to use Python and its frameworks for this project because, Python is a programming language that works very well in machine learning algorithms and has a very good interface within websites. Python is one of the easiest languages to learn and process. Clear definition of syntax; its simple interface makes it easier to read. 
+<p align=justify>We are going to use Python and its frameworks for this project because Python is a programming language that works very well in machine learning algorithms and has a very good interface within websites. Python is one of the easiest languages to learn and process. Clear definition of syntax; its simple interface makes it easier to read. 
 
 <p align=justify>Another advantage of Python is its ability to access standard libraries. UNIX can be moved to platforms such as Windows and Macintosh without requiring interface changes. Python's source code is easy to maintain and allows the use of interactive modes. Another reason why Python is so popular is its wide range of operations, including data mining and deep learning.
 
@@ -37,7 +37,7 @@
 | SCRUM | An agile software development methodology based on iterative and incremental approach. |
 ## 1.4 Overview Of Document
 
-<p align=justify>More detailed information of the rest of the content is clarified in the below sections. Section 2.1. is "Architecture Design Approach" which contains information about the development methodology of the project. Section 2.2 contains information about which technologies will our project have and how will we use them. Section 2.3 is the Class diagram that represents the structure of a system by showing the system's classes, their attributes, operations, and the relationships among objects. Section 2.4 contains information about the different roles of the system's architectural components. Such as "Admin Operations", "User Operations", "Prediction System ". Section 2.5 contains the activity diagram of the project that represents the workflows of activities and actions.
+<p align=justify>More detailed information of the rest of the content is clarified in the below sections. Section 2.1. is the "Architecture Design Approach" which contains information about the development methodology of the project. Section 2.2 contains information about which technologies will our project have and how will we use them. Section 2.3 is the Class diagram that represents the structure of a system by showing the system's classes, their attributes, operations, and the relationships among objects. Section 2.4 contains information about the different roles of the system's architectural components. Such as "Admin Operations", "User Operations", "Prediction System ". Section 2.5 contains the activity diagram of the project that represents the workflows of activities and actions.
 
 
 # 2. Architectural Design
@@ -67,7 +67,7 @@
 
 | Position| Registered User|
 | ------------- | ------------- |
-| Login Page| The user can login to the system |
+| Login Page| The user can log in to the system |
 | User Profile Page| The user registered to the system can update his / her profile information from the Home Page |
 | Home Page| The user can list the movies that are similar to the desired movie with the details. |
 | Home Page| The user can add a friend |
@@ -78,9 +78,9 @@
 
 | Position| Unregistered User|
 | ------------- | ------------- |
-| Login Page| The user can login to the system |
+| Login Page| The user can log in to the system |
 | Register Page| The user can register to the system |
-| Home Page| The user can list the movies that are similar to the movie they declare to the system with less details than registered user. |
+| Home Page| The user can list the movies that are similar to the movie they declare to the system with fewer details than the registered users. |
 
 | Position| Admin|
 | ------------- | ------------- |
@@ -92,9 +92,9 @@
 
 
 ## 2.5 Activity Diagram
-![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/activiity_diagram.PNG?raw=true)
+![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Basic%20Activity%20Diagram%20Example.png?raw=true)
 <br>
-[Click For A Better View](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/activiity_diagram.PNG?raw=true)
+[Click For A Better View](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Basic%20Activity%20Diagram%20Example.png?raw=true)
 # 3. Use Case Realizations
 
 ![use](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)
@@ -105,9 +105,9 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 <br>
 * ****Login Page:**** Registered users logs in to the system by validating their own username and password.(Figure 2)
 
-* ****Register Page:**** Users register to the system by entering their information. After this process, the system saves the user to the database as a registered user.(Figure 1)
+* ****Register Page:**** Users register to the system by entering their information. After this process, the system saves the user to the database as a registered user. (Figure 1)
 
-* ****Home Page:**** The system redirects registered or unregistered users to this page. Most of the system's functionalities can be accessed from this page.(Figure 3)
+* ****Home Page:**** The system redirects registered or unregistered users to this page. Most of the system's functionalities can be accessed from this page. (Figure 3)
 
 * ****User Profile:**** Registered users can change their information from this page. Also, they can add or remove friends from this page.
 

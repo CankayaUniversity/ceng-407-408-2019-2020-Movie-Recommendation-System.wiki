@@ -76,13 +76,19 @@ Movie Recommendation System is going to have different product functions. Those 
 
 - Users can use the system even if they don't register or log in to the system. 
 - If they write the name of the movie they watch and enjoy, the system will give them similar movies with the percentage of similarity. 
-- With the register button, they can register to the system.
+- With the register button, they can register to the system from the register page.
+- If the user already has an account he/she can log in with the login button from the login page.
 
 ### Add Friend Page
 
 - Users who registered can use this page
 - Users can add a friend and see their similarities in movie tastes.
 - Users can also see their friend's movie that they watched and liked.
+
+### Movie Page
+
+- Users can display the information of the selected movie.
+- Registered users can rate and make comments about the movie.
 
 ### Profile Page
 

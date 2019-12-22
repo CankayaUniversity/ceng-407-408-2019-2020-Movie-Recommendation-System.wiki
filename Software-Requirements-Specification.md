@@ -70,7 +70,7 @@ Movie Recommendation System can be reached from any computer that connects to th
 
 ## 2.5 Product Functions
 
-Movie Recommendation System is gonna have different parts.
+Movie Recommendation System is going to have different product functions. Those product functions explained one by one in the below sections.
 
 ### Home Page
 

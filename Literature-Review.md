@@ -6,9 +6,11 @@
 
 <p align=justify>Over the past 5 years, watching movies and series on digital platforms is now a part of our lives. While the film industry is slowly losing its influence, watching movies on the Internet and paying less for it is becoming a better and easier method for everyone. With the increase in our internet speeds, we are now able to watch movies or series from various platforms very comfortably. Some companies that foreseen this development have increased their investments in this field and have become the pioneers of this sector[1].
 
-<p align=justify>As we can see from the picture below, the internet movie watching sector has increased over the years and will continue to increase at the same speed.
+<p align=justify>As we can see from the Figure 1, the internet movie watching sector has increased over the years and will continue to increase at the same speed.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/1.png)
+
+**<p align=center>Figure 1**
 
 ## 2.What Is a Recommendation System?
 
@@ -29,6 +31,9 @@ There are basically 4 important recommendation systems.
 So it works as follows; "If you like product A, you like product B" [3].
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/ccc.PNG)
+**<p align=center>Figure 2**
+
+
 
 ### Collaborative Filtering Systems
 
@@ -43,6 +48,8 @@ _There are 2 types of Collaborative Filtering Systems_ :
 <p align=justify>This algorithm is based on associating similar customers. It works quite well but takes a long time to work. It is difficult to implement this algorithm for large platforms.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/3.PNG)
+**<p align=center>Figure 3**
+
 
 - Item Based Collaborative Filtering
 

@@ -94,11 +94,15 @@ Movie Recommendation System is going to have different product functions. Those 
 
 - Users can update their pieces of information
 
-## 2.6 User Characteristics
+## 2.6 Constraints
 
-Our system's language is English so, users should understand English if they want to use the system
+The movie Recommendation system is designed for users from all around the world. So our system will support only the English language.
 
-## 2.7 Use Case Diagram
+## 2.7 User Characteristics
+
+Our system's language is English so, users should understand English if they want to use the system.
+
+## 2.8 Use Case Diagram
 [![Subsystem.jpg](https://i.postimg.cc/vmd11Tkb/Subsystem.jpg)](https://postimg.cc/SnDQ3Smv)
 # 3.Specification of Requirements
 

@@ -75,6 +75,8 @@
 | Home Page| The user can select the movies they watched for the background of User-User recommendation |
 | Home Page| The user can see their friend's movie that movies tastes are similar to his / her movie taste which is performed by the machine learning algorithm |
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/registered%20user2.PNG)
+
 
 | Position| Unregistered User|
 | ------------- | ------------- |
@@ -82,11 +84,15 @@
 | Register Page| The user can register to the system |
 | Home Page| The user can list the movies that are similar to the movie they declare to the system with fewer details than the registered users. |
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Unregistered%20User.PNG)
+
 | Position| Admin|
 | ------------- | ------------- |
 | Panel| The admin can update the algorithm and dataset for better recommendations |
 | Home Page| The admin can delete users |
 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/admin.PNG)
 
 
 

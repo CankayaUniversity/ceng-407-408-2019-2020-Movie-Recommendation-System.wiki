@@ -4,11 +4,11 @@ In this document, we will define our actions and use cases with test plans.
 
 ## 1.1 Overview
 
-System features and use cased of the Movie Recommendation System is planned to be tested. Requirements,functions and more details had been determined in SRS and SDD documents before.
+System features and use cased of the Movie Recommendation System are planned to be tested. Requirements, functions and more details had been determined in SRS and SDD documents before.
 
 ## 1.2 Scope
 
-This document includes existing interfaces , integration of all functions.
+This document includes existing interfaces, integration of all functions.
 
 ## 1.3 Terminology
 
@@ -20,11 +20,11 @@ This document includes existing interfaces , integration of all functions.
 
 # 2.Features To Be Tested
 
-This section gives a brief description and lists of all the major features to be tested. Movie Recommendation System has 2 main parts which are Registered User and Non-Registered User. For each major feature there will be a Test Design Specifications added as a section.
+This section gives a brief description and lists of all the major features to be tested. Movie Recommendation System has 2 main parts which are Registered, User and Non-Registered User. For each major feature, there will be a Test Design Specifications added as a section.
 
 ## 2.1 Graphical User Interface (GUI)
 
-Most of our projects features related with GUI. GUI contains login page , register page , movie pages, and movie detail pages. There are 2 main parts of GUI which are Registered and Non-Registered parts. If the user registered to system , they can access all of the pages with Movie Like Button , User Similarity and Add Friend.They should like the movies in order to get recommendations related with their likes. They should also add friend and like movie in order to see the movie taste similarity between their friends and also they should add friends to see this. If users are non-registered , they can't access Like Buttons and User Similarity. They have to write the movie name one by one and choose one of them and see the details of that movie.Of course they can't see the movie similarity between users because they are not registered.
+Most of the features of our project related to GUI. GUI contains a login page, register page, movie pages, and movie detail pages. There are 2 main parts of GUI which are Registered and Non-Registered parts. If the user registered to the system, they can access all of the pages with Movie Like Button, User Similarity and Add Friend. They should like the movies in order to get recommendations related to their likes. They should also add friends and like a movie in order to see the movie taste similarity between their friends and also they should add friends to see this. If users are non-registered, they can't access Like Buttons and User Similarity. They have to write the movie name one by one and choose one of them and see the details of that movie. Of course, they can't see the movie similarity between users because they are not registered.
 
 
 
@@ -32,16 +32,17 @@ Most of our projects features related with GUI. GUI contains login page , regist
 
 ## 2.2 General Features (GF)
 
-In this field , user-independent systematic data is required for proper operation of the system
+In this field, user-independent systematic data is required for proper operation of the system
 
 
 
 
 # 3. ITEM PASS/FAIL CRITERIA
 
-This sections describes the general rule to use to decide then a test case passes and when it fails.
+This section describes the general rule to use to decide then a test case passes and when it fails.
 
 ## 3.1 Exit Criteria
+The product will be considered successful when we accomplish the functionalities that we pre-determined. Those functionalities can be found in our SRS and SDD documents.
 
 - %100 of the test cases are executed
 - %99.9 of the test cases are passed
@@ -57,7 +58,25 @@ This sections describes the general rule to use to decide then a test case passe
 
 ### 5.1.1 Subfeatures to be tested
 
-#### 5.1.1.1
+#### 5.1.1.1 Register Button (GUI.REG.BTN)
+
+If a user wants to be registered to the system and use its exclusive contents, he/she could do it by entering the specified information that the system requires. Such as First name, last name, email, password.If the inputted values are valid. (System checks whether they are valid or not) The user registers to the system successfully. This button also redirects the user to the homepage after a successful registration.
+
+#### 5.1.1.2 Login Button (GUI.LOG.BTN)
+
+If the user has an account for the system already(Registered already), he/she can access the system's exclusive contents by inputting the required information. These pieces of information are the username and password of the user. If the inputted values match the values in the database, the user logs in.
+
+#### 5.1.1.3 Don't have an account Link (GUI.FORGOT.LINK)
+
+This link only redirects the user from the login page to the register page.
+
+#### 5.1.1.4 Forgot Password Link (GUI.FORGOT.LINK)
+
+If the user has an account but can not remember his/her password, he/she can reset his/her own password by clicking this link that is on the login page. With this link, the user enters its email and then the system sends a link to that inputted email address. When the user clicks that link that sent by the system. He/she encounters with a password reset page where he/she can reset the account's password. This is a multiple-step process, it has several sub-functionalities. Thus, more buttons such as;
+* Email Submit Button(In order to send the link to the inputted mail)
+* Change Password Button
+
+
 
 
 

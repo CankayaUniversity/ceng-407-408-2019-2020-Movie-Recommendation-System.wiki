@@ -27,13 +27,6 @@ This section gives a brief description and lists of all the major features to be
 Most of our projects features related with GUI. GUI contains login page , register page , movie pages, and movie detail pages. There are 2 main parts of GUI which are Registered and Non-Registered parts. If the user registered to system , they can access all of the pages with Movie Like Button , User Similarity and Add Friend.They should like the movies in order to get recommendations related with their likes. They should also add friend and like movie in order to see the movie taste similarity between their friends and also they should add friends to see this. If users are non-registered , they can't access Like Buttons and User Similarity. They have to write the movie name one by one and choose one of them and see the details of that movie.Of course they can't see the movie similarity between users because they are not registered.
 
 
-### 2.1.1 Register(RG)
-
-User can register to system. If they are registered, they can access more features of Movie Recommendation System
-
-### 2.1.2  Login (LG)
-
-Registered user can login to system.
 
 
 
@@ -44,12 +37,27 @@ In this field , user-independent systematic data is required for proper operatio
 
 
 
-# 4. ITEM PASS/FAIL CRITERIA
+# 3. ITEM PASS/FAIL CRITERIA
 
 This sections describes the general rule to use to decide then a test case passes and when it fails.
 
-## 4.1 Exit Criteria
+## 3.1 Exit Criteria
 
+- %100 of the test cases are executed
+- %99.9 of the test cases are passed
+- All High (H) and Medium (M) priorities of test cases passed
+
+
+# 4. References
+
+
+# 5. Test Design Specifications
+
+## 5.1 Graphical User Interface (GUI)
+
+### 5.1.1 Subfeatures to be tested
+
+#### 5.1.1.1
 
 
 

@@ -84,7 +84,7 @@ User can use Like Button only if the user has an account.With this button, user 
 
 When the user likes movies, there will be a link which is Get Recommendation button. With this button, users can get movie recommendations related with their likes.
 
-#### 5.1.1.7 Add Friend (GUI.RECOMMENDATION.LINK)
+#### 5.1.1.7 Add Friend (GUI.FRIEND.LINK)
 
 User can add a friend. This feature provides us to perform the machine learning algorithm which is about user similarity. With this feature,  we can provide to user see their similarities between their friends.
 

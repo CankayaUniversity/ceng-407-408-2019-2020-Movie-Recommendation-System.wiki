@@ -76,7 +76,13 @@ If the user has an account but can not remember his/her password, he/she can res
 * Email Submit Button(In order to send the link to the inputted mail)
 * Change Password Button
 
+#### 5.1.1.5 Like Button (GUI.LIKE.BTN)
 
+User can use Like Button only if the user has an account.With this button, user can like the movies and movie name is written to the database. Then, in order to running the recommendation algorithms, parse the data from that table and perform the algorithm.
+
+#### 5.1.1.5 Get Recommendation (GUI.RECOMMENDATION.LINK)
+
+When the user likes movies, there will be a link which is Get Recommendation button. With this button, users can get movie recommendations related with their likes.
 
 
 

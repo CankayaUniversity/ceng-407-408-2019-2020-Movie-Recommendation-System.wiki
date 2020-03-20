@@ -95,6 +95,11 @@ User can add a friend. This feature provides us to perform the machine learning 
 | GUI.REG.BTN| Graphical User Interface | H| Select 'Register' button and there will open register page
 
 
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.LOG.BTN| Graphical User Interface | H| Select 'Login' button and there will be opened login  page
 
-
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.ACC.LINK| Graphical User Interface |M| Select 'Don't have an account' link and there will be opened register page
 

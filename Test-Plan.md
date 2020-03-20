@@ -16,7 +16,8 @@ This document includes existing interfaces, integration of all functions.
 | ------------- | ------------- |
 | GUI| Graphical User Interface |
 | UI| User Interface |
-| GF| General Features|
+| ML| Machine Learning|
+| DB| DataBase|
 
 # 2.Features To Be Tested
 
@@ -25,16 +26,6 @@ This section gives a brief description and lists of all the major features to be
 ## 2.1 Graphical User Interface (GUI)
 
 Most of the features of our project related to GUI. GUI contains a login page, register page, movie pages, and movie detail pages. There are 2 main parts of GUI which are Registered and Non-Registered parts. If the user registered to the system, they can access all of the pages with Movie Like Button, User Similarity and Add Friend. They should like the movies in order to get recommendations related to their likes. They should also add friends and like a movie in order to see the movie taste similarity between their friends and also they should add friends to see this. If users are non-registered, they can't access Like Buttons and User Similarity. They have to write the movie name one by one and choose one of them and see the details of that movie. Of course, they can't see the movie similarity between users because they are not registered.
-
-
-
-
-
-## 2.2 General Features (GF)
-
-In this field, user-independent systematic data is required for proper operation of the system
-
-
 
 
 # 3. ITEM PASS/FAIL CRITERIA
@@ -114,4 +105,51 @@ User can add a friend. This feature provides us to perform the machine learning 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
 | GUI.RECOMMENDATION.LINK| 3.1 | H| Select 'Get Recommendation' link and there will be opened a page which people can see the suggested movies according to the movies they like
+
+## 5.2 DataBase (DB)
+
+### 5.2.1 Subfeatures to be tested
+
+#### 5.2.1.1 LoginQuery (DBS.LGNQRY)
+
+User will write the username and password. If that is correct, they will see the main page.
+
+#### 5.2.1.2 RegisterQuery (DBS.REGQRY)
+
+User will write the username,password and more details about him. The query will go to the database and keep it there.
+
+#### 5.2.1.3 LikeQuery (DBS.LIKEQRY)
+
+User will like the movies.In each like, the movie name will be written to the database in order to get movie recommendations.
+
+#### 5.2.1.4 AddFriendQuery (DBS.FRIENDQRY)
+
+User will add a friend and that will be written to the database in order to get user similarity
+
+### 5.2.2 Test Cases
+
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| DBS.LGNQRY| 3.1 | H| This query is for logins
+| DBS.DBS.REGQRY| 3.1 | H| This query performs user to register
+| DBS.LIKEQRY| 3.1 | H| This query is for movie likes and in order to get movie recommendations
+| DBS.FRIENDQRY| 3.1 | H| This query is keep the users friends and then give them a similarity between their friends
+
+## 5.3 Machine Learning(ML)
+
+### 5.3.1 Subfeatures to be tested
+
+# 5.3.1.1 Cosine Similarity (ML.COS_SIM)
+
+This is all about the backend of the program.
+
+### 5.3.2 Test Cases
+
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| ML.COS_SIM.1| 3.1 | H| If the user write the name of the movie to the textbox, they will get highest 10 movies that similar they write.
+| ML.COS_SIM.2| 3.1 | H| If users add friends, they will get similarities between him/her. This is also performed by the cosine similarity
+| ML.COS_SIM.3| 3.1 | H| If user registered, they will like movies.Then if they select 'get recommendations' , they will get highest 8 movies that they liked before
+
+
 

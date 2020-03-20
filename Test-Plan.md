@@ -66,7 +66,7 @@ If a user wants to be registered to the system and use its exclusive contents, h
 
 If the user has an account for the system already(Registered already), he/she can access the system's exclusive contents by inputting the required information. These pieces of information are the username and password of the user. If the inputted values match the values in the database, the user logs in.
 
-#### 5.1.1.3 Don't have an account Link (GUI.FORGOT.LINK)
+#### 5.1.1.3 Don't have an account Link (GUI.ACC.LINK)
 
 This link only redirects the user from the login page to the register page.
 
@@ -87,6 +87,14 @@ When the user likes movies, there will be a link which is Get Recommendation but
 #### 5.1.1.7 Add Friend (GUI.FRIEND.LINK)
 
 User can add a friend. This feature provides us to perform the machine learning algorithm which is about user similarity. With this feature,  we can provide to user see their similarities between their friends.
+
+## 5.1.2 Test Cases
+
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.REG.BTN| Graphical User Interface | H| Select 'Register' button and there will open register page
+
+
 
 
 

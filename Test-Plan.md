@@ -139,7 +139,7 @@ User will add a friend and that will be written to the database in order to get 
 
 ### 5.3.1 Subfeatures to be tested
 
-# 5.3.1.1 Cosine Similarity (ML.COS_SIM)
+#### 5.3.1.1 Cosine Similarity (ML.COS_SIM)
 
 This is all about the backend of the program.
 

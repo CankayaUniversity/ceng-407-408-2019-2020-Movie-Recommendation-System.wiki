@@ -92,14 +92,26 @@ User can add a friend. This feature provides us to perform the machine learning 
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
-| GUI.REG.BTN| Graphical User Interface | H| Select 'Register' button and there will open register page
+| GUI.REG.BTN| 3.1 | H| Select 'Register' button and there will open register page
 
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
-| GUI.LOG.BTN| Graphical User Interface | H| Select 'Login' button and there will be opened login  page
+| GUI.LOG.BTN| 3.1 | H| Select 'Login' button and there will be opened login  page
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
-| GUI.ACC.LINK| Graphical User Interface |M| Select 'Don't have an account' link and there will be opened register page
+| GUI.ACC.LINK| 3.1 |M| Select 'Don't have an account' link and there will be opened register page
+
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.FORGOT.LINK| Graphical User Interface | H| Select 'Forgot Password' button and we will send a link to email in order to change passwords if users forgot
+
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.LIKE.BTN| 3.1 | H| Select 'Like' button in order running the algorithm of the recommendation which is in the 'Get Recommendation' Page
+
+| TC ID| Requirements| Priority | Scenario
+| ------------- | ------------- | ------------- | ------------- |
+| GUI.RECOMMENDATION.LINK| 3.1 | H| Select 'Get Recommendation' link and there will be opened a page which people can see the suggested movies according to the movies they like
 

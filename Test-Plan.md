@@ -69,15 +69,15 @@ If the user has an account but can not remember his/her password, he/she can res
 
 #### 5.1.1.5 Like Button (GUI.LIKE.BTN)
 
-User can use Like Button only if the user has an account.With this button, user can like the movies and movie name is written to the database. Then, in order to running the recommendation algorithms, parse the data from that table and perform the algorithm.
+Users can use Like Button only if the user has an account. With this button, the user can like the movies and the movie name is written to the database. Then, in order to run the recommendation algorithms, parse the data from that table and perform the algorithm.
 
 #### 5.1.1.6 Get Recommendation (GUI.RECOMMENDATION.LINK)
 
-When the user likes movies, there will be a link which is Get Recommendation button. With this button, users can get movie recommendations related with their likes.
+When the user likes movies, there will be a link which is Get Recommendation button. With this button, users can get movie recommendations related to their likes.
 
 #### 5.1.1.7 Add Friend (GUI.FRIEND.LINK)
 
-User can add a friend. This feature provides us to perform the machine learning algorithm which is about user similarity. With this feature,  we can provide to user see their similarities between their friends.
+Users can add a friend. This feature provides us to perform the machine learning algorithm which is about user similarity. With this feature,  we can provide users to see their similarities between their friends.
 
 ## 5.1.2 Test Cases
 
@@ -100,7 +100,7 @@ User can add a friend. This feature provides us to perform the machine learning 
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
-| GUI.LIKE.BTN| 3.1 | H| Select 'Like' button in order running the algorithm of the recommendation which is in the 'Get Recommendation' Page
+| GUI.LIKE.BTN| 3.1 | H| Select 'Like' button in an order running the algorithm of the recommendation which is in the 'Get Recommendation' Page
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
@@ -112,15 +112,15 @@ User can add a friend. This feature provides us to perform the machine learning 
 
 #### 5.2.1.1 LoginQuery (DBS.LGNQRY)
 
-User will write the username and password. If that is correct, they will see the main page.
+The user will write the username and password. If that is correct, they will see the main page.
 
 #### 5.2.1.2 RegisterQuery (DBS.REGQRY)
 
-User will write the username,password and more details about him. The query will go to the database and keep it there.
+The user will write the username, password and more details about him. The query will go to the database and keep it there.
 
 #### 5.2.1.3 LikeQuery (DBS.LIKEQRY)
 
-User will like the movies.In each like, the movie name will be written to the database in order to get movie recommendations.
+Users will like the movies. In each like, the movie name will be written to the database in order to get movie recommendations.
 
 #### 5.2.1.4 AddFriendQuery (DBS.FRIENDQRY)
 
@@ -133,7 +133,7 @@ User will add a friend and that will be written to the database in order to get 
 | DBS.LGNQRY| 3.1 | H| This query is for logins
 | DBS.DBS.REGQRY| 3.1 | H| This query performs user to register
 | DBS.LIKEQRY| 3.1 | H| This query is for movie likes and in order to get movie recommendations
-| DBS.FRIENDQRY| 3.1 | H| This query is keep the users friends and then give them a similarity between their friends
+| DBS.FRIENDQRY| 3.1 | H| This query is kept the user's friends and then give them a similarity between their friends
 
 ## 5.3 Machine Learning(ML)
 
@@ -147,9 +147,9 @@ This is all about the backend of the program.
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
-| ML.COS_SIM.1| 3.1 | H| If the user write the name of the movie to the textbox, they will get highest 10 movies that similar they write.
+| ML.COS_SIM.1| 3.1 | H| If the user writes the name of the movie to the textbox, they will get the highest 10 movies that similar they write.
 | ML.COS_SIM.2| 3.1 | H| If users add friends, they will get similarities between him/her. This is also performed by the cosine similarity
-| ML.COS_SIM.3| 3.1 | H| If user registered, they will like movies.Then if they select 'get recommendations' , they will get highest 8 movies that they liked before
+| ML.COS_SIM.3| 3.1 | H| If the user registered, they will like movies. Then if they select 'get recommendations', they will get the highest 8 movies that they liked before
 
 
 

@@ -207,7 +207,7 @@ This is all about the backend of the program.
 | Purpose |If user wants to get recommendations, he/she has to like the movies |
 | Requirements | 3.1|
 | Priority | High|
-| Estimated Time Needed | Less than 1 minute |
+| Estimated Time Needed | Less than 2 seconds |
 | Dependency | Server must be running |
 | Setup | - |
 | Procedure |Click 'Like' sign  |
@@ -219,7 +219,7 @@ This is all about the backend of the program.
 | Purpose |When user likes movies, if they want to get recommendations, they should use this feature from the webpage |
 | Requirements | 3.1|
 | Priority | High|
-| Estimated Time Needed | Less than 1 minute |
+| Estimated Time Needed | Less than 10 seconds |
 | Dependency | User must like at least 8 movies |
 | Setup | - |
 | Procedure |Click 'Get Recommendations' link  |

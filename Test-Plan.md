@@ -210,8 +210,8 @@ This is all about the backend of the program.
 | Estimated Time Needed | Less than 1 minute |
 | Dependency | Server must be running |
 | Setup | - |
-| Procedure |  |
-| Cleanup |  |
+| Procedure |Click 'Like' sign  |
+| Cleanup |Like / If you liked before; dislike  |
 
 ### 6.6 GUI.RECOMMENDATION.LINK
 | TC ID| GUI.RECOMMENDATION.LINK|
@@ -220,7 +220,7 @@ This is all about the backend of the program.
 | Requirements | 3.1|
 | Priority | High|
 | Estimated Time Needed | Less than 1 minute |
-| Dependency | Server must be running |
+| Dependency | User must like at least 8 movies |
 | Setup | - |
-| Procedure |  |
-| Cleanup |  |
+| Procedure |Click 'Get Recommendations' link  |
+| Cleanup |User goes to another page which they get recommendations  |

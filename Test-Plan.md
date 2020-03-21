@@ -92,7 +92,7 @@ Users can add a friend. This feature provides us to perform the machine learning
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
-| GUI.ACC.LINK| 3.1 |M| Select 'Don't have an account' link and there will be opened register page
+| GUI.ACC.LINK| 3.1 |L| Select 'Don't have an account' link and there will be opened register page
 
 | TC ID| Requirements| Priority | Scenario
 | ------------- | ------------- | ------------- | ------------- |
@@ -151,5 +151,76 @@ This is all about the backend of the program.
 | ML.COS_SIM.2| 3.1 | H| If users add friends, they will get similarities between him/her. This is also performed by the cosine similarity
 | ML.COS_SIM.3| 3.1 | H| If the user registered, they will like movies. Then if they select 'get recommendations', they will get the highest 8 movies that they liked before
 
+## 6. Detailed Test Cases
 
+### 6.1 GUI.REG.BTN
+| TC ID| GUI.REG.BTN|
+| ------------- | ------------- |
+| Purpose | Register the user to the system|
+| Requirements | 3.1|
+| Priority | High|
+| Estimated Time Needed | Less than 1 minute |
+| Dependency | Server must be running |
+| Setup | - |
+| Procedure | Click the register button from the homepage to redirect to the registration page, then click "Register" button after inputted your information validly |
+| Cleanup | Successful registration / Exit
 
+### 6.2 GUI.LOG.BTN
+| TC ID| GUI.LOG.BTN|
+| ------------- | ------------- |
+| Purpose | Log the user to the system|
+| Requirements | 3.1|
+| Priority | High|
+| Estimated Time Needed | Less than 1 minute |
+| Dependency | Server must be running |
+| Setup | - |
+| Procedure | Click the login button from the homepage to redirect to the login page, then click the "Login" button after inputted your information validly |
+| Cleanup | Successful user validation from database / Exit
+
+### 6.3 GUI.ACC.LINK
+| TC ID| GUI.ACC.LINK|
+| ------------- | ------------- |
+| Purpose | Redirect the user to the registration page |
+| Requirements | 3.1|
+| Priority | Low |
+| Estimated Time Needed | Less than 1 minute |
+| Dependency | Server must be running |
+| Setup | - |
+| Procedure | Click the "Don't Have An Account" link from the Login page |
+| Cleanup | Redirection to the page
+
+### 6.4 GUI.FORGOT.LINK
+| TC ID| GUI.FORGOT.LINK|
+| ------------- | ------------- |
+| Purpose | Reset the password of the user if the user wants to change the password of his/her account|
+| Requirements | 3.1|
+| Priority | High|
+| Estimated Time Needed | 1 - 5 minutes |
+| Dependency | Server must be running / Email of the user must be valid |
+| Setup | - |
+| Procedure | Click the "forgot your password" link from the Login page |
+| Cleanup | Successful password reset / Exit
+
+### 6.5 GUI.LIKE.BTN
+| TC ID| GUI.LIKE.BTN|
+| ------------- | ------------- |
+| Purpose | |
+| Requirements | 3.1|
+| Priority | High|
+| Estimated Time Needed | Less than 1 minute |
+| Dependency | Server must be running |
+| Setup | - |
+| Procedure |  |
+| Cleanup |  |
+
+### 6.6 GUI.RECOMMENDATION.LINK
+| TC ID| GUI.RECOMMENDATION.LINK|
+| ------------- | ------------- |
+| Purpose | |
+| Requirements | 3.1|
+| Priority | High|
+| Estimated Time Needed | Less than 1 minute |
+| Dependency | Server must be running |
+| Setup | - |
+| Procedure |  |
+| Cleanup |  |

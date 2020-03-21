@@ -204,7 +204,7 @@ This is all about the backend of the program.
 ### 6.5 GUI.LIKE.BTN
 | TC ID| GUI.LIKE.BTN|
 | ------------- | ------------- |
-| Purpose | |
+| Purpose |If user wants to get recommendations, he/she has to like the movies |
 | Requirements | 3.1|
 | Priority | High|
 | Estimated Time Needed | Less than 1 minute |
@@ -216,7 +216,7 @@ This is all about the backend of the program.
 ### 6.6 GUI.RECOMMENDATION.LINK
 | TC ID| GUI.RECOMMENDATION.LINK|
 | ------------- | ------------- |
-| Purpose | |
+| Purpose |When user likes movies, if they want to get recommendations, they should use this feature from the webpage |
 | Requirements | 3.1|
 | Priority | High|
 | Estimated Time Needed | Less than 1 minute |

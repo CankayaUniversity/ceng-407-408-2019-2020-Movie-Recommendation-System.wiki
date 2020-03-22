@@ -13,6 +13,8 @@
 
 * [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification)
 
+* [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Requirements-Specification)
+
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document)
 
 * [Our Project Web Page](https://dorukgursey.github.io/MREWEBPAGE/)

@@ -33,7 +33,7 @@
 | ------------- | ------------- |
 | Django  | A Python-based open-source web framework developed by Django Software Foundation. |
 | MVT | Model-View-Template architectural pattern that the Django framework uses. |
-| PostgreSQL | A general-purpose object-relational database management system.|
+| SQLite | A lightweight embedded database management system.|
 | SCRUM | An agile software development methodology based on iterative and incremental approach. |
 ## 1.4 Overview Of Document
 
@@ -52,7 +52,7 @@
 
 <p align=justify>We have planned to use Django Framework. The main purpose of the Django Framework is to facilitate the use of complex web applications. Django is designed with a policy of reusability, modularity and rapid development process. Django also provides a dynamic management panel that incorporates the basic record insertion, deletion, editing and update functions for each project. 
 
-<p align=justify>A convenient web framework for those who want to get rid of complex databases. Django is an open-source web framework that uses an MVT architect structure written in Python programming language. The structure we call MVT is Model, View, and Template. It shows us that Django was coded in the development stage by paying attention to this structure. Also, we think to use PostgreSQL or SQLite for database design. We will decide while developing the project. The database has a very important place here because the application runs completely through the database. Thanks to the database we will be able to collect information about users and give them the information they want. For the background, we are thinking of using HTML, CSS, and javascript.
+<p align=justify>A convenient web framework for those who want to get rid of complex databases. Django is an open-source web framework that uses an MVT architect structure written in Python programming language. The structure we call MVT is Model, View, and Template. It shows us that Django was coded in the development stage by paying attention to this structure. Also, we are going to use SQLite for database design because it is reliable and reading and writing operations are fast. The database has a very important place here because the application runs completely through the database. Thanks to the database we will be able to collect information about users and give them the information they want. For the background, we are thinking of using HTML, CSS, and javascript.
 
 
 

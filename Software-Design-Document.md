@@ -75,7 +75,7 @@
 | Home Page| The users can select and list the movies that they rated(liked) |
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/registered%20user2.PNG)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/registered%20user_latest.png?raw=true)
 
 
 | Position| Unregistered User|
@@ -98,7 +98,7 @@
 
 
 ## 2.5 Activity Diagram
-![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Activity.png?raw=true)
+![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/ad_latest.PNG?raw=true)
 <br>
 [Click For A Better View](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Activity.png?raw=true)
 # 3. Use Case Realizations

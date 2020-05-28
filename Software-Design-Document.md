@@ -118,15 +118,18 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 * ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.(Figure 4)
 
 ## 3.2 UI Design Screenshots
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/REGISTER.PNG?raw=true" width="500">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/5.PNG?raw=true" width="500">
 
 * Figure 1
 <br>
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/LOGIN.PNG?raw=true" width="500">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/3.PNG?raw=true" width="500">
 
 * Figure 2
 <br>
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/HOMEPAGE.PNG?raw=true" width="500">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/4.PNG?raw=true" width="500">
 
 * Figure 3
 <br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/2.PNG?raw=true" width="500">
+
+* Figure 4

@@ -115,7 +115,7 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 
 * ****Home Page:**** The system redirects registered or unregistered users to this page. Most of the system's functionalities can be accessed from this page. (Figure 3)
 
-* ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.
+* ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.(Figure 4)
 
 ## 3.2 UI Design Screenshots
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/REGISTER.PNG?raw=true" width="500">

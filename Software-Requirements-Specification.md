@@ -33,7 +33,7 @@
 ## 1.2 Scope Of The Project
 <p align=justify>People used to have a hard time finding a movie that suits them. Because until 10 years ago, how could we set up a fast algorithm when our computers were not running fast? Even though people found such algorithms, we couldn't implement them because our calculations powers were slow. With the development of technology, such algorithms that could work fast began to be developed. Even though we don't realize this, they offer something every day. 
 
-<p align=justify>The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon, Netflix, and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have large datasets of movies, but they offer to a movie by looking at the movie user write to the system and give the movie name that similar to user wrote. This is a user-based system. In our project, we aim that use both User Based and Item Based.
+<p align=justify>The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon, Netflix, and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have large datasets of movies, users can find similar movies that they searched for. Our system will also include those approaches and benefit from those platforms to develop a unique movie recommendation system.
 
 User will have 2 choices:
 - Find movies similar to the movie that the user writes to the system.

@@ -36,7 +36,7 @@
 <p align=justify>The aim of this project is to propose movies using specific algorithms according to the movies people like. Recently, similar systems have been used by large companies such as Amazon, Netflix, and Spotify. Netflix uses a system similar to this, but only for movies on its own platform. IMBD also uses this system and they have large datasets of movies, but they offer to a movie by looking at the movie user write to the system and give the movie name that similar to user wrote. This is a user-based system. In our project, we aim that use both User Based and Item Based.
 
 User will have 2 choices:
-- Find movies similar to the movie he writes to the system.
+- Find movies similar to the movie that the user writes to the system.
 - The system recommends movies based on user's movie preferences(whether he/she pressed the like button of a movie) and proposes similar movies to them.
 
 ## 1.3 Glossary

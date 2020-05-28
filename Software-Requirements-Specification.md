@@ -102,7 +102,7 @@ The movie Recommendation system is designed for users from all around the world.
 Our system's language is English so, users should understand English if they want to use the system.
 
 ## 2.8 Use Case Diagram
-[![Subsystem.jpg](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/ucd_latest.PNG?raw=true)
+![ucd](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/ucd_latest.PNG?raw=true)
 # 3.Specification of Requirements
 
 ## 3.1 External Interface Requirements

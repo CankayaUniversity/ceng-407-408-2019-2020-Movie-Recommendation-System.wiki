@@ -68,12 +68,12 @@
 | Position| Registered User|
 | ------------- | ------------- |
 | Login Page| The user can log in to the system |
-| User Profile Page| The user registered to the system can update his / her profile information from the Home Page |
-| Home Page| The user can list the movies that are similar to the desired movie with the details. |
-| Home Page| The user can add a friend |
-| Home Page| The user can see his / her friends list |
-| Home Page| The user can select the movies they watched for the background of User-User recommendation |
-| Home Page| The user can see their friend's movie that movies tastes are similar to his / her movie taste which is performed by the machine learning algorithm |
+| Home Page| The user can list and browse the movies in the system |
+| Home Page| The users can rate(like) movies. |
+| Movie Page| The users can rate(like) movies. |
+| Home Page| The users can list the movies that are similar to the previous rated(liked) movies with the details. |
+| Home Page| The users can select and list the movies that they rated(liked) |
+
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/registered%20user2.PNG)
 
@@ -82,14 +82,14 @@
 | ------------- | ------------- |
 | Login Page| The user can log in to the system |
 | Register Page| The user can register to the system |
-| Home Page| The user can list the movies that are similar to the movie they declare to the system with fewer details than the registered users. |
+| Home Page| The user can list and browse the movies in the system |
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Unregistered%20User.PNG)
 
 | Position| Admin|
 | ------------- | ------------- |
 | Panel| The admin can update the algorithm and dataset for better recommendations |
-| Home Page| The admin can delete users |
+| Home Page| The admin can alter information and delete users |
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/admin.PNG)
@@ -114,8 +114,6 @@ Our project's UI (User Interface) Design will contain 5 different user interacta
 * ****Register Page:**** Users register to the system by entering their information. After this process, the system saves the user to the database as a registered user. (Figure 1)
 
 * ****Home Page:**** The system redirects registered or unregistered users to this page. Most of the system's functionalities can be accessed from this page. (Figure 3)
-
-* ****User Profile:**** Registered users can change their information from this page. Also, they can add or remove friends from this page.
 
 * ****Movie Page:**** Registered or unregistered users can access this type of page by selecting any movie they want and can examine the information about the movie. Registered users can rate movies and receive suggestions from the system based on their decisions.
 

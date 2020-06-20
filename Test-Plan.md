@@ -25,7 +25,7 @@ This section gives a brief description and lists of all the major features to be
 
 ## 2.1 Graphical User Interface (GUI)
 
-Most of the features of our project related to GUI. GUI contains a login page, register page, movie pages, and movie detail pages. There are 2 main parts of GUI which are Registered and Non-Registered parts. If the user registered to the system, they can access all of the pages with Movie Like Button, User Similarity and Add Friend. They should like the movies in order to get recommendations related to their likes. They should also add friends and like a movie in order to see the movie taste similarity between their friends and also they should add friends to see this. If users are non-registered, they can't access Like Buttons and User Similarity. They have to write the movie name one by one and choose one of them and see the details of that movie. Of course, they can't see the movie similarity between users because they are not registered.
+Most of the features of our project related to GUI. GUI contains a login page, register page, movie pages, and movie detail pages. There are 2 main parts of GUI which are Registered and Non-Registered parts. If the user registered to the system, they can access all of the pages with Movie Like Button. They should like the movies in order to get recommendations related to their likes.  If users are non-registered, they can't access Like Buttons and User Similarity. They have to write the movie name one by one and choose one of them and see the details of that movie. Of course, they can't see the movie similarity between users because they are not registered.
 
 
 # 3. ITEM PASS/FAIL CRITERIA
@@ -75,9 +75,6 @@ Users can use Like Button only if the user has an account. With this button, the
 
 When the user likes movies, there will be a link which is Get Recommendation button. With this button, users can get movie recommendations related to their likes.
 
-#### 5.1.1.7 Add Friend (GUI.FRIEND.LINK)
-
-Users can add a friend. This feature provides us to perform the machine learning algorithm which is about user similarity. With this feature,  we can provide users to see their similarities between their friends.
 
 ## 5.1.2 Test Cases
 
@@ -122,9 +119,7 @@ The user will write the username, password and more details about him. The query
 
 Users will like the movies. In each like, the movie name will be written to the database in order to get movie recommendations.
 
-#### 5.2.1.4 AddFriendQuery (DBS.FRIENDQRY)
 
-User will add a friend and that will be written to the database in order to get user similarity
 
 ### 5.2.2 Test Cases
 
@@ -133,7 +128,7 @@ User will add a friend and that will be written to the database in order to get 
 | DBS.LGNQRY| 3.1 | H| This query is for logins
 | DBS.DBS.REGQRY| 3.1 | H| This query performs user to register
 | DBS.LIKEQRY| 3.1 | H| This query is for movie likes and in order to get movie recommendations
-| DBS.FRIENDQRY| 3.1 | H| This query is kept the user's friends and then give them a similarity between their friends
+
 
 ## 5.3 Machine Learning(ML)
 

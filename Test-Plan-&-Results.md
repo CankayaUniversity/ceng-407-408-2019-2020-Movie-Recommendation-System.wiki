@@ -219,3 +219,10 @@ This is all about the backend of the program.
 | Setup | - |
 | Procedure |Click 'Get Recommendations' link  |
 | Cleanup |User goes to another page which they get recommendations  |
+
+# Results
+
+- Django was used in project development.
+- Cosine Similarity was used in the algorithm which is about to offer movies to people.
+- In the project, number of 8  were shown importance. Only 8 movies are shown to the user on one page.
+- The number of pages has been reduced as much as possible so that the user can easily do whatever she wants.

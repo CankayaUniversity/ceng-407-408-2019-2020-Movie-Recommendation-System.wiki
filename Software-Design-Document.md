@@ -100,7 +100,7 @@
 ## 2.5 Activity Diagram
 ![act](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/ad_latest.PNG?raw=true)
 <br>
-[Click For A Better View](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/test/Activity.png?raw=true)
+
 # 3. Use Case Realizations
 
 ![use](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/IMAGES/DIAGRAM.png?raw=true)

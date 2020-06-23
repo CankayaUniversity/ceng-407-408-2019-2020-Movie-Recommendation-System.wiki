@@ -23,5 +23,7 @@
 
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/Project_Poster2020_MRS.pptx)
 
+* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/CENG_408_Project_Report.pdf)
+
 ## Demo
 * [Project Demo Video](https://www.youtube.com/watch?v=1qsSRL-zpSo)

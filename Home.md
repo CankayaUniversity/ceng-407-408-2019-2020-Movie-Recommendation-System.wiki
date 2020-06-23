@@ -21,5 +21,7 @@
 
 * [Our Project Web Page](https://dorukgursey.github.io/MREWEBPAGE/)
 
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/Project_Poster2020_MRS.pptx)
+
 ## Demo
 * [Project Demo Video](https://www.youtube.com/watch?v=1qsSRL-zpSo)

@@ -17,11 +17,11 @@
 
 * [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/wiki/Software-Design-Document)
 
-* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/Project_Poster2020_MRS.pptx)
-
 * [Our Project Web Page](https://dorukgursey.github.io/MREWEBPAGE/)
 
 * [407 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/CENG%20407%20Presentation.pptx)
+
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/Project_Poster2020_MRS.pptx)
 
 * [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/CENG_408_Project_Report.pdf)
 

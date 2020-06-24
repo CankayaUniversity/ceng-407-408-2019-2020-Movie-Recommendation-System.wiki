@@ -1,5 +1,5 @@
 ## 1st Semester Work Plan
-<br><h3>[Project Work Plan(Google Docs)](https://docs.google.com/spreadsheets/d/1RAYCJQzMgMfAeLMHEyivBVf82PMz2qzvh9m-9q87_1M/edit?usp=sharing)</h3>
+<h2>[Project Work Plan(Google Docs)](https://docs.google.com/spreadsheets/d/1RAYCJQzMgMfAeLMHEyivBVf82PMz2qzvh9m-9q87_1M/edit?usp=sharing)</h3>
 * 29 Eylül 2019   - Project Proposal Form
 * 2 Ekim 2019     - Team Setup
 * 9 Ekim 2019     - Project Selection Form

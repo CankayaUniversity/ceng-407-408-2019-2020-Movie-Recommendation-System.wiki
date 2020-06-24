@@ -12,4 +12,5 @@
 * 14/15 Ocak 2020 - Presentation (will be added to GitHub repo)
 
 ## 2nd Semester Work Plan
+![WP2](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/WP.PNG?raw=true)
  

@@ -9,3 +9,6 @@
 * 13 Aralık 2019  - Software Design Description (will be prepared as GitHub wiki page)
 * 27 Aralık 2019  - Project Report / Project Tracking Form (will be prepared as PDF document, added to GitHub repo, and additionally printed copy will be submitted to the coordinator)
 * 14/15 Ocak 2020 - Presentation (will be added to GitHub repo)
+
+## 2nd Semester Work Plan
+ 

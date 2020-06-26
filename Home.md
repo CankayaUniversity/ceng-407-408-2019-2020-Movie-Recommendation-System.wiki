@@ -28,3 +28,5 @@
 * [Installation Guide And Final Release](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/releases/tag/V.1.0.4)
 ## Demo
 * [Project Demo Video](https://www.youtube.com/watch?v=1qsSRL-zpSo)
+
+* [408 Presentation](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Movie-Recommendation-System/blob/master/CENG_408%20Presentation%20.pptx)
